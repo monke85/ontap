@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f2">
+  <title>Ôn tập lớp 11</title>
+  <style>
+    :root{font-family:"Segoe UI",system-ui,sans-serif;color:#222a23;background:#f8f7f2;line-height:1.55;color-scheme:light}
+    *{box-sizing:border-box}body{margin:0}a{color:inherit;text-decoration:none}a:focus-visible,h1:focus-visible{outline:3px solid #735796;outline-offset:5px}[hidden]{display:none!important}
+    .wrap{width:min(1050px,calc(100% - 48px));margin-inline:auto}.bar{padding:15px 0;border-bottom:1px solid #e3e4d9;background:#fff}.identity{display:inline-flex;align-items:center;gap:9px;font-size:.93rem;font-weight:750}.monogram{display:grid;place-items:center;width:34px;height:34px;background:#243d2d;color:#fff;border-radius:10px;font-family:Georgia,serif;font-size:24px}
+    main{padding:clamp(40px,8vw,92px) 0 64px}.back{display:inline-flex;align-items:center;gap:5px;color:#425c4b;font-weight:660;font-size:.9rem;margin-bottom:26px}.back:hover{text-decoration:underline}.hero{max-width:680px;margin-bottom:32px}.hero h1{font-size:clamp(2.7rem,7vw,5rem);line-height:1;letter-spacing:-.062em;margin:0 0 13px;font-weight:770}.hero p{font-size:1.08rem;color:#505c52;margin:0;max-width:55ch}
+    .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.areas{grid-template-columns:repeat(2,minmax(0,1fr));max-width:810px}.card{position:relative;display:flex;min-height:233px;flex-direction:column;justify-content:space-between;gap:25px;overflow:hidden;padding:22px;border:1px solid var(--stroke);background:var(--tint);border-radius:19px;transition:transform .16s,box-shadow .16s}.card:hover{transform:translateY(-3px);box-shadow:0 10px 22px #243d2d15}.card:active{transform:none}.physics{--tint:#eaf0f8;--stroke:#d9e3ee;--accent:#224364}.chemistry{--tint:#f1eaf9;--stroke:#e6d9f2;--accent:#563c70}.biology{--tint:#e4efe1;--stroke:#d7e7d4;--accent:#2c553d}.study{--tint:#f3ecdc;--stroke:#e8dec2;--accent:#564721}.symbol{display:grid;place-items:center;width:53px;height:53px;border-radius:14px;background:#ffffffa9;color:var(--accent);font-family:Georgia,serif;font-size:27px;font-weight:700}.card h2{font-size:1.43rem;line-height:1.2;letter-spacing:-.025em;margin:0 29px 6px 0}.card p{font-size:.91rem;color:#47524a;margin:0}.arrow{position:absolute;bottom:21px;right:21px;color:var(--accent);font-size:1.4rem;line-height:1}.subject-topics{margin:24px 0 0;color:#47524a;font-size:.92rem}.empty{max-width:540px;border:1px solid #e6d9f2;background:#f1eaf9;border-radius:17px;padding:22px;color:#533c68}
+    .arrow{top:24px;bottom:auto}.chemistry .symbol{font-size:21px}
+    @media(max-width:690px){.wrap{width:calc(100% - 32px)}.cards,.areas{grid-template-columns:1fr}.card{min-height:160px;gap:14px;padding:17px}.arrow{right:17px;top:17px}.symbol{width:43px;height:43px;font-size:22px}.chemistry .symbol{font-size:17px}.hero{margin-bottom:24px}}
+    @media(prefers-reduced-motion:reduce){.card{transition:none}}
+  </style>
+</head>
+<body>
+  <header class="bar"><div class="wrap"><a class="identity" href="#mon-hoc"><span class="monogram" aria-hidden="true">∴</span> Ôn tập lớp 11</a></div></header>
+  <main class="wrap">
+    <section data-view="mon-hoc" aria-labelledby="home-title">
+      <div class="hero"><h1 id="home-title" tabindex="-1">Chọn môn học</h1><p>Đọc kiến thức và làm bài theo đề cương của bạn.</p></div>
+      <div class="cards">
+        <a class="card physics" href="luyen-tap-vat-li-11.html"><span class="symbol" aria-hidden="true">λ</span><div><h2>Vật lí</h2><p>Ôn tập học kì I · 95 câu</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+        <a class="card chemistry" href="#hoa-hoc"><span class="symbol" aria-hidden="true">H₂O</span><div><h2>Hóa học</h2><p>Chưa có đề cương</p></div><span class="arrow" aria-hidden="true">→</span></a>
+        <a class="card biology" href="#sinh-hoc"><span class="symbol" aria-hidden="true">✿</span><div><h2>Sinh học</h2><p>Dinh dưỡng, hô hấp và tuần hoàn ở động vật</p></div><span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+    </section>
+    <section data-view="sinh-hoc" aria-labelledby="biology-title" hidden>
+      <a class="back" href="#mon-hoc">← Tất cả môn học</a>
+      <div class="hero"><h1 id="biology-title" tabindex="-1">Sinh học</h1><p>Dinh dưỡng và tiêu hóa · Hô hấp · Tuần hoàn</p></div>
+      <div class="cards areas">
+        <a class="card study" href="kien-thuc-sinh-hoc-11.html"><span class="symbol" aria-hidden="true">≡</span><div><h2>Kiến thức</h2><p>Quá trình, bảng so sánh và công thức của ba chủ đề.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+        <a class="card biology" href="luyen-tap-sinh-hoc-11.html"><span class="symbol" aria-hidden="true">✓</span><div><h2>Luyện tập</h2><p>Nộp từng câu trắc nghiệm và đọc lời giải tự luận.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+    <section data-view="hoa-hoc" aria-labelledby="chemistry-title" hidden>
+      <a class="back" href="#mon-hoc">← Tất cả môn học</a>
+      <div class="hero"><h1 id="chemistry-title" tabindex="-1">Hóa học</h1></div>
+      <p class="empty">Chưa có đề cương Hóa học trong bộ ôn tập.</p>
+    </section>
+  </main>
+  <script>
+    const views = [...document.querySelectorAll('[data-view]')];
+    function showView(focus) {
+      const requested = window.location.hash.slice(1);
+      const active = views.find(view => view.dataset.view === requested) ?? views[0];
+      views.forEach(view => { view.hidden = view !== active; });
+      const heading = active.querySelector('h1');
+      document.title = active === views[0] ? 'Ôn tập lớp 11' : `${heading.textContent} • Ôn tập lớp 11`;
+      if (focus) heading.focus();
+    }
+    window.addEventListener('hashchange', () => showView(true));
+    showView(false);
+  </script>
+</body>
+</html>
